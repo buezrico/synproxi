@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import ContactForm from "../components/contact/ContactForm";
+import { CONTACT_EMAIL } from "../lib/site";
 
 export const metadata: Metadata = {
   title: "Contact | Synproxi",
@@ -70,10 +71,10 @@ export default function ContactPage() {
                 <div>
                   <p className="text-xs text-outline mb-1">EMAIL</p>
                   <a
-                    href="mailto:hello@synproxi.studio"
+                    href={`mailto:${CONTACT_EMAIL}`}
                     className="text-lg font-medium hover:text-primary transition-colors"
                   >
-                    hello@synproxi.studio
+                    {CONTACT_EMAIL}
                   </a>
                 </div>
               </div>

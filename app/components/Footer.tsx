@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { CONTACT_EMAIL, SOCIAL_LINKS } from "../lib/site";
 
 const menuLinks = [
   { label: "Home", href: "/" },
@@ -13,8 +14,8 @@ const connectLinks = [
     label: "WhatsApp",
     href: "https://chat.whatsapp.com/JmSB2Mgpwrr7NWAzjEpbyq",
   },
-  { label: "LinkedIn", href: "#" },
-  { label: "Twitter (X)", href: "#" },
+  // Social profiles only show once they have a real URL in app/lib/site.ts.
+  ...SOCIAL_LINKS.filter((link) => link.href),
 ];
 
 export default function Footer() {
@@ -72,21 +73,26 @@ export default function Footer() {
 
         <div>
           <h5 className="text-primary font-bold mb-6 font-headline">
-            Newsletter
+            Get in touch
           </h5>
-          <p className="text-xs text-on-surface-variant mb-4">
-            Stay updated with our latest insights.
-          </p>
-          <div className="flex gap-2 focus-within:ring-1 ring-primary rounded overflow-hidden">
-            <input
-              type="email"
-              placeholder="email@example.com"
-              className="bg-surface-container border-none text-xs w-full focus:ring-0 text-on-surface placeholder:text-outline"
-            />
-            <button className="bg-primary text-surface px-4 py-2 font-bold text-xs whitespace-nowrap">
-              Join
-            </button>
-          </div>
+          <ul className="space-y-4 text-sm text-on-surface-variant">
+            <li>
+              <a
+                href={`mailto:${CONTACT_EMAIL}`}
+                className="hover:text-primary transition-colors break-all"
+              >
+                {CONTACT_EMAIL}
+              </a>
+            </li>
+            <li>
+              <Link
+                href="/contact"
+                className="inline-block bg-primary text-surface px-4 py-2 rounded font-bold text-xs hover:opacity-90 transition-opacity"
+              >
+                Start a project
+              </Link>
+            </li>
+          </ul>
         </div>
       </div>
 
@@ -94,14 +100,6 @@ export default function Footer() {
         <p className="text-sm text-on-surface-variant">
           &copy; {new Date().getFullYear()} Synproxi. All rights reserved.
         </p>
-        <div className="flex gap-8 text-xs text-on-surface-variant">
-          <Link href="#" className="hover:text-primary">
-            Privacy Policy
-          </Link>
-          <Link href="#" className="hover:text-primary">
-            Terms of Service
-          </Link>
-        </div>
       </div>
     </footer>
   );
