@@ -10,7 +10,7 @@ export default function Hero() {
         <div className="inline-flex items-center gap-2 px-3 py-1 bg-secondary-container/30 rounded-full border border-outline-variant/15">
           <span className="flex h-2 w-2 rounded-full bg-primary pulse-dot" />
           <span className="text-[10px] font-mono tracking-widest uppercase text-on-secondary-container">
-            Availability: Q2 2026 OPEN
+            Availability: Open for new projects
           </span>
         </div>
 

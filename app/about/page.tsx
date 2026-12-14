@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { CONTACT_EMAIL } from "../lib/site";
 
 export const metadata: Metadata = {
   title: "About | Synproxi",
@@ -143,7 +144,7 @@ export default function AboutPage() {
                 Start a Project
               </Link>
               <a
-                href="mailto:hello@synproxi.studio"
+                href={`mailto:${CONTACT_EMAIL}`}
                 className="px-10 py-4 bg-white/5 border border-outline-variant text-on-surface font-bold rounded-lg hover:bg-white/10 transition-all text-lg"
               >
                 Join the Team

@@ -9,8 +9,8 @@ export default function CTABand() {
           Have an idea? Let&apos;s build it.
         </h2>
         <p className="max-w-xl mx-auto text-on-surface-variant text-lg mb-12">
-          We&apos;re currently accepting new projects for Q2 2026. Secure your
-          spot in our development pipeline.
+          We&apos;re currently accepting new projects. Secure your spot in our
+          development pipeline.
         </p>
         <Link
           href="/contact"
